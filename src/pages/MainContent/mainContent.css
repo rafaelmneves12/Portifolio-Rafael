@@ -1,0 +1,63 @@
+/* Containers Principais */
+
+.main-content {
+  margin-left: 400px;
+  width: calc(100% - 400px);
+  padding: 20px;
+  flex: 1;
+  max-height: 100vh;
+  box-sizing: border-box;
+  scrollbar-width: auto;
+  scrollbar-color: #444 #030f22;
+}
+
+.container-secundary{
+    margin: 180px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+
+
+
+/* Mobile (até 480px) */
+@media (max-width: 480px) {
+  .main-content {
+    margin-left: 80px;
+  }
+
+  .container-secundary{
+    margin-top: 3350px;
+  }
+}
+
+/* Tablet (481px até 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .main-content {
+    margin-left: 80px;
+  }
+
+  .container-secundary{
+    margin-top: 350px;
+  }
+}
+
+/* Tablet maior / Landscape (769px até 1024px) */
+@media (min-width: 769px) and (max-width: 1420px) {
+  .main-content {
+    margin-left: 80px;
+  }
+
+  .container-secundary{
+    margin-top: 350px;
+  }
+}
+
+
+
+
+
+
+
+
+

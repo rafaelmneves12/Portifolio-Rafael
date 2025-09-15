@@ -1,0 +1,156 @@
+.certificado-container{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-bottom: 100px;
+  width: 100%;
+}
+
+.card-certificado {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  width: 100%;
+}
+
+.certificado-container h1 {
+  margin-bottom: 50px;
+  font-size: 40px;
+  color: rgb(255, 255, 255);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  position: relative;
+}
+
+.certificado-container h1::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 3px;
+  border-radius: 2px;
+  width: 0;
+  background-color: #ffffff94;
+  transition: 0.8s ease;
+}
+
+.certificado-container h1.animate-line::after {
+  width: 100%;
+}
+
+.area-certificado {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  width: 200px;
+}
+
+.area-certificado h4{
+  font-size: 16px;
+  color: #fff;
+  font-weight: 300;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  border-radius: 6px;
+  transition: 0.3s;
+  width: 200px;
+}
+
+.area-certificado h4 svg{
+  margin-right: 5px;
+}
+
+.area-certificado h4:hover{
+  color: rgba(13, 190, 160, 0.87);
+  cursor: pointer;
+}
+
+.area-certificado h4 p{
+  color: #868686;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.container-img {
+  position: relative; /* necessário para o overlay funcionar */
+  display: inline-block;
+  cursor: pointer;
+}
+
+.container-img img {
+  width: 100%;
+  height: 140px;
+  border: 10px ridge;
+  border-color: rgba(33, 218, 208, 0.329); 
+  border-radius: 4px;
+  box-shadow: 0 3px 6px 8px rgba(0,0,0,0.2);
+  object-fit: cover;
+  margin-right: 10px;
+  display: block;
+}
+
+.container-img::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 220px; height: 100%;
+  background-color: rgba(13, 190, 161, 0);
+  border-radius: 4px; /* mesma curva da imagem */
+  transition: background-color 0.3s ease;
+}
+
+.container-img:hover::after {
+  background-color: rgba(17, 150, 128, 0.534);
+}
+
+.container-img svg{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-30%, -50%); /* Centraliza o ícone */
+  opacity: 0;
+  font-size: 40px;
+  transition: opacity 0.5s ease; /* suavidade no fade-in */
+  z-index: 3; /* acima da imagem e do ::after */
+  pointer-events: none; /* impede que bloqueie cliques na imagem */
+  background: transparent;
+  color: rgb(255, 255, 255);
+}
+
+.container-img:hover svg{
+  opacity: 1; /* aparece com fade-in */
+  transform: translate(-30%, -50%) scale(1); /* cresce para tamanho normal */
+}
+
+    /* Area de certificado Modal */
+
+    .modal {
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  max-width: 90%;
+  max-height: 90%;
+  border: 4px solid white;
+  box-shadow: 0 0 10px black;
+  border-radius: 5px;
+}
+
+.close {
+  padding: 5px 10px;
+  border-radius: 4px;
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}

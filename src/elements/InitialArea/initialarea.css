@@ -1,0 +1,109 @@
+.profile-container {
+  box-shadow: 0 8px 24px rgba(19, 80, 150, 0.12);
+  border-radius: 20px;
+  background-color: #0a192f;
+  padding: 20px;
+  gap: 30px;
+  display: flex;
+  flex-direction: row;
+  scrollbar-width: thin;
+  scrollbar-color: #444 transparent;
+  width: 100%;
+}
+
+.profile-container img {
+  width: 100%;
+  height: 200px;
+  border-radius: 50%;
+  opacity: 0;
+  border: 4px solid rgb(201, 201, 201);
+  transition: opacity 1.5s ease;
+}
+
+.card-image {
+  border-radius: 50%; /* círculo perfeito */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+
+}
+
+.card-image img.animate-on-load {
+  opacity: 1;
+}
+
+.card-image img {
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-description {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: #ccd6f6;
+  width: 500px;
+}
+
+.card-description h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin: 0;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.card-description a{
+  margin-top: 10px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #8892b0;
+}
+
+.description-skills{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.description-skills span{
+  background-color: rgba(13, 190, 160, 0.1);
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 300;
+  margin-right: 15px;
+  box-shadow: 2px 3px rgba(0, 0, 0, 0.1);
+  color: rgb(201, 202, 202);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.description-skills span svg{
+    background: none;
+}
+
+
+
+
+/* Paragrafo Com Informações */
+
+.paragraph-container {
+  margin-bottom: 5rem;
+}
+
+.paragraph-container p {
+  font-size: 18px;
+  color: gray;
+  line-height: 1.3;
+  letter-spacing: 0.1px;
+}
+
+.paragraph-container strong {
+  color: rgb(230, 229, 229);
+  font-weight: 500;
+}

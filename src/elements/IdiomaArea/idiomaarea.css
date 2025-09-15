@@ -1,0 +1,44 @@
+.container-barra{
+  margin-bottom: 50px;
+  width: 100%;
+}
+
+.title-idioma h2{
+  color: #fff;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  text-shadow: 1px 1px 1px  rgba(0, 0, 0, 0.5);
+}
+
+.title-idioma h3{
+  color: rgb(170, 170, 170);
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.nivel-texto{
+  color: gray;
+  font-weight: 100;
+  margin-bottom: 5px;
+}
+
+.barra-externa {
+  width: 100%;          /* largura da barra lateral */
+  height: 10px;        /* altura total da barra */
+  background-color: #8b8b8b3a; /* cor de fundo da barra */
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+}
+
+.barra-interna {
+  border-radius: 5px;
+  width: 40%;           /* ocupa toda a largura do contêiner */
+  height: 10px;             /* será alterado dinamicamente */
+  background-color: rgba(16, 211, 178, 0.534); /* cor do progresso */
+  position: absolute;
+  bottom: 0;             /* começa de baixo para simular subida */
+  transition: height 0.5s ease; /* animação ao mudar porcentagem */
+  box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.596);
+}
